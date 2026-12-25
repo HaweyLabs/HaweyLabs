@@ -5,6 +5,13 @@ Independent games with strong worlds: a rain-soaked crime city, a mystery in a b
 ## Gotham: Smoke & Shadows
 A 1930s Art Deco crime adventure seen from above. Walk and drive a living city, answer ringing telephones and follow a 75-mission story through changing seasons and weather.
 
+### Cinematic teaser
+
+
+
+https://github.com/user-attachments/assets/cb90243f-2f14-4906-accc-98a0bc16e621
+
+### Gameplay
 
 
 https://github.com/user-attachments/assets/356441b0-82f0-4811-90cf-2db5b2175826
