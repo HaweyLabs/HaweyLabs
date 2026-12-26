@@ -1,6 +1,25 @@
 # HaweyLabs
 
-Independent games with strong worlds: a rain-soaked crime city, a mystery in a botanical estate, a cosy farm and a neon future. Four games, all **under development**.
+Independent games with strong worlds: the gate of ancient Thebes, a rain-soaked crime city, a mystery in a botanical estate, a cosy farm and a neon future. Five games, all **under development**.
+
+## MA'AT: The Gate of Thebes
+A pixel-art document inspection game in ancient Egypt. Question each visitor, compare the pass with the register, then stamp it green or red. Seal the gate when the omens come, and earn enough to keep your family housed.
+
+### Cinematic teaser
+
+
+
+https://github.com/user-attachments/assets/b31401b4-6036-4450-81cb-39c4810f19cb
+
+### Gameplay
+
+
+https://github.com/user-attachments/assets/cf968474-c6c9-4214-90e6-efefcd24af61
+
+| ![MA'AT title screen](maat-title.jpg) | ![Stamping a pass at the gate](maat-play.jpg) |
+|---|---|
+
+**Platforms:** Web browser, desktop and phone, test build
 
 ## Gotham: Smoke & Shadows
 A 1930s Art Deco crime adventure seen from above. Walk and drive a living city, answer ringing telephones and follow a 75-mission story through changing seasons and weather.
