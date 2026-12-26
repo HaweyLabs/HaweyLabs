@@ -14,7 +14,10 @@ https://github.com/user-attachments/assets/b31401b4-6036-4450-81cb-39c4810f19cb
 ### Gameplay
 
 
-https://github.com/user-attachments/assets/cf968474-c6c9-4214-90e6-efefcd24af61
+
+
+https://github.com/user-attachments/assets/181b9169-bd87-4acb-8fc9-8738fb277a37
+
 
 | ![MA'AT title screen](maat-title.jpg) | ![Stamping a pass at the gate](maat-play.jpg) |
 |---|---|
